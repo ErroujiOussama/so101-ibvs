@@ -1,0 +1,11 @@
+build/
+install/
+log/
+__pycache__/
+*.pyc
+.pytest_cache/
+results/bags/
+*.mcap
+*.pth
+*.pt
+.venv/

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it.
+title: "so101-ibvs: image-based visual servoing for the SO-101 arm with learned feature matching"
+type: software
+authors:
+  - family-names: Errouji
+    given-names: Oussama
+license: Apache-2.0
+repository-code: https://github.com/ErroujiOussama/so101-ibvs
+version: 1.0.0

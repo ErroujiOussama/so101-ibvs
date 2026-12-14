@@ -1,0 +1,9 @@
+# 20 % wrong matches injected, recorded with images for the comparison video.
+seed: 21
+trials: 2
+duration: 8.0
+images: true
+sampling: {alpha: 0.4, radial: 0.035, start_offset: [0.30, 0.25, 0.25, 0.25, 0.50]}
+conditions:
+  robust: {ibvs_matcher: {inject_outlier_ratio: 0.2}}
+  plain: {ibvs_matcher: {inject_outlier_ratio: 0.2}, ibvs_servo: {robust: false}}

@@ -1,0 +1,25 @@
+ibvs_matcher:
+  ros__parameters:
+    frontend: aliked_lightglue   # superpoint_lightglue | superpoint_superglue | sift | orb
+    max_keypoints: 512
+    epipolar_threshold_px: 2.0
+    mask_bottom: 0.0
+
+ibvs_servo:
+  ros__parameters:
+    base_frame: world
+    camera_frame: camera_optical_frame
+    command_rate: 50.0
+    # Adaptive gain [1/s]: gain_zero near the goal, gain_inf far from it.
+    gain_zero: 1.6
+    gain_inf: 0.6
+    gain_slope: 12.0
+    damping: 0.002
+    max_joint_vel: 0.8
+    interaction: mean
+    robust: true
+    estimate_depth: true
+    prior_depth: 0.30
+    depth_rotation_sigma: 0.25   # tolerated calibration error, see core/depth.py
+    converged_px: 1.0
+    converged_frames: 10

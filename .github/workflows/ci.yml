@@ -1,0 +1,40 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  core:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy pytest
+      - run: python -m pytest -q test
+        working-directory: src/so101_ibvs
+
+  ros:
+    runs-on: ubuntu-latest
+    container: ros:jazzy
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install dependencies
+        run: |
+          apt-get update
+          rosdep update
+          rosdep install --from-paths src --ignore-src -r -y
+      - name: Build
+        shell: bash
+        run: |
+          source /opt/ros/jazzy/setup.bash
+          colcon build
+      - name: Check the robot and world descriptions
+        shell: bash
+        run: |
+          source install/setup.bash
+          xacro src/so101_description/urdf/so101.urdf.xacro > /tmp/so101.urdf
+          check_urdf /tmp/so101.urdf || (apt-get install -y liburdfdom-tools && check_urdf /tmp/so101.urdf)
+          python3 -c "import so101_ibvs.nodes.servo_node, so101_ibvs.nodes.viz_node, so101_ibvs.nodes.matcher_node"

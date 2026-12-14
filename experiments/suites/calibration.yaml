@@ -1,0 +1,11 @@
+# Wrong hand-eye rotation and focal length inside the controller.
+seed: 13
+trials: 20
+duration: 10.0
+sampling: {alpha: 0.4, radial: 0.035, start_offset: [0.30, 0.25, 0.25, 0.25, 0.50]}
+conditions:
+  exact:
+  handeye_5deg: {ibvs_servo: {inject_handeye_deg: 5.0}}
+  handeye_15deg: {ibvs_servo: {inject_handeye_deg: 15.0}}
+  focal_0.8: {ibvs_servo: {inject_focal_scale: 0.8}}
+  focal_1.25: {ibvs_servo: {inject_focal_scale: 1.25}}

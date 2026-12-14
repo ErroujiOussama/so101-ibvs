@@ -1,0 +1,11 @@
+# Controller comparison: same 20 trials for every method.
+seed: 7
+trials: 20
+duration: 12.0
+sampling: {alpha: 0.4, radial: 0.035, start_offset: [0.30, 0.25, 0.25, 0.25, 0.50]}
+conditions:
+  ours:
+  classical:      # constant interaction matrix, fixed gain, guessed depth, plain least squares
+    ibvs_servo: {interaction: desired, robust: false, estimate_depth: false, gain_zero: 1.0, gain_inf: 1.0}
+  replay:         # no vision: return to the taught joint angles
+    replay: true

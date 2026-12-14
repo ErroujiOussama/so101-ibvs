@@ -1,0 +1,12 @@
+# Wrong matches injected after RANSAC, with and without M-estimation.
+seed: 11
+trials: 10
+duration: 10.0
+sampling: {alpha: 0.4, radial: 0.035, start_offset: [0.30, 0.25, 0.25, 0.25, 0.50]}
+conditions:
+  r0.0_robust: {ibvs_matcher: {inject_outlier_ratio: 0.0}, ibvs_servo: {robust: true}}
+  r0.0_plain: {ibvs_matcher: {inject_outlier_ratio: 0.0}, ibvs_servo: {robust: false}}
+  r0.2_robust: {ibvs_matcher: {inject_outlier_ratio: 0.2}, ibvs_servo: {robust: true}}
+  r0.2_plain: {ibvs_matcher: {inject_outlier_ratio: 0.2}, ibvs_servo: {robust: false}}
+  r0.4_robust: {ibvs_matcher: {inject_outlier_ratio: 0.4}, ibvs_servo: {robust: true}}
+  r0.4_plain: {ibvs_matcher: {inject_outlier_ratio: 0.4}, ibvs_servo: {robust: false}}

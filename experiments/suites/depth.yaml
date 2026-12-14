@@ -1,0 +1,12 @@
+# Wrong depth prior, with and without depth from the arm's own motion. True depth is about 0.25 m.
+seed: 12
+trials: 10
+duration: 10.0
+sampling: {alpha: 0.4, radial: 0.035, start_offset: [0.30, 0.25, 0.25, 0.25, 0.50]}
+conditions:
+  z0.08_estimated: {ibvs_servo: {prior_depth: 0.08, estimate_depth: true}}
+  z0.08_fixed: {ibvs_servo: {prior_depth: 0.08, estimate_depth: false}}
+  z0.25_estimated: {ibvs_servo: {prior_depth: 0.25, estimate_depth: true}}
+  z0.25_fixed: {ibvs_servo: {prior_depth: 0.25, estimate_depth: false}}
+  z0.8_estimated: {ibvs_servo: {prior_depth: 0.8, estimate_depth: true}}
+  z0.8_fixed: {ibvs_servo: {prior_depth: 0.8, estimate_depth: false}}

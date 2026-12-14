@@ -1,0 +1,9 @@
+<robot name="so101_kinematics">
+  <link name="base"/><link name="shoulder"/><link name="upper_arm"/><link name="lower_arm"/><link name="wrist"/><link name="gripper"/><link name="camera"/>
+  <joint name="1" type="revolute"><origin xyz="0.0207909 -0.0230745 0.0948817" rpy="-3.14159 0 1.5708"/><parent link="base"/><child link="shoulder"/><axis xyz="0 0 1"/><limit lower="-1.91986" upper="1.91986" effort="10" velocity="10"/></joint>
+  <joint name="2" type="revolute"><origin xyz="-0.0303992 -0.0182778 -0.0542" rpy="-1.5708 -1.5708 0"/><parent link="shoulder"/><child link="upper_arm"/><axis xyz="0 0 1"/><limit lower="-1.74533" upper="1.74533" effort="10" velocity="10"/></joint>
+  <joint name="3" type="revolute"><origin xyz="-0.11257 -0.028 0" rpy="0 0 1.5708"/><parent link="upper_arm"/><child link="lower_arm"/><axis xyz="0 0 1"/><limit lower="-1.74533" upper="1.5708" effort="10" velocity="10"/></joint>
+  <joint name="4" type="revolute"><origin xyz="-0.1349 0.0052 0" rpy="0 0 -1.5708"/><parent link="lower_arm"/><child link="wrist"/><axis xyz="0 0 1"/><limit lower="-1.65806" upper="1.65806" effort="10" velocity="10"/></joint>
+  <joint name="5" type="revolute"><origin xyz="0 -0.0611 0.0181" rpy="1.5708 0 3.14159"/><parent link="wrist"/><child link="gripper"/><axis xyz="0 0 1"/><limit lower="-2.79253" upper="2.79253" effort="10" velocity="10"/></joint>
+  <joint name="cam" type="fixed"><origin xyz="0.07 0 -0.02" rpy="3.14159265 0 -1.57079633"/><parent link="gripper"/><child link="camera"/></joint>
+</robot>

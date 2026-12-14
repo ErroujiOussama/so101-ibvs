@@ -1,0 +1,8 @@
+# Trials recorded with images, for the videos and qualitative figures.
+seed: 21
+trials: 3
+duration: 8.0
+images: true
+sampling: {alpha: 0.4, radial: 0.035, start_offset: [0.30, 0.25, 0.25, 0.25, 0.50]}
+conditions:
+  ours:

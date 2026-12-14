@@ -1,0 +1,6 @@
+# Two quick trials to check an installation.
+seed: 1
+trials: 2
+duration: 8.0
+conditions:
+  ours:

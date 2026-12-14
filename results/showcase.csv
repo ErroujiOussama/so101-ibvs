@@ -1,0 +1,4 @@
+suite,condition,trial,alpha_deg,shift_mm,start_mm,start_deg,final_mm,final_deg,final_px,settle_s,valid_ratio,rate_hz,matches
+showcase,ours,0,21.005,12.319,46.6,17.349,0.0175,0.0039,0.1199,4.534,1.0,18.0,434.9722
+showcase,ours,1,-12.757,22.066,21.9392,24.5547,0.0395,0.0082,0.0796,3.434,1.0,19.375,455.7742
+showcase,ours,2,-22.267,21.516,46.1772,21.7701,0.0207,0.0073,0.0974,4.01,1.0,17.375,446.5899

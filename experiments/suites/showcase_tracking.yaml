@@ -1,0 +1,7 @@
+seed: 15
+trials: 1
+duration: 20.0
+images: true
+sampling: {alpha: 0.05, radial: 0.01, start_offset: [0.15, 0.1, 0.1, 0.1, 0.2]}
+conditions:
+  T8_ff: {motion: {amplitude: 0.25, period: 8}, ibvs_servo: {gain_inf: 1.6, estimate_depth: false, prior_depth: 0.25, target_feedforward: true}}

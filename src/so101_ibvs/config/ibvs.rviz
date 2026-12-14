@@ -1,0 +1,50 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+    Splitter Ratio: 0.55
+Visualization Manager:
+  Class: ""
+  Displays:
+    - {Class: rviz_default_plugins/Grid, Name: Table, Enabled: true, Cell Size: 0.05, Plane Cell Count: 20, Color: 190; 196; 202, Alpha: 0.6, Plane: XY, Reference Frame: world, Offset: {X: 0.2, Y: 0, Z: 0}}
+    - Class: rviz_default_plugins/RobotModel
+      Name: SO-101
+      Enabled: true
+      Description Source: Topic
+      Description Topic: {Value: /robot_description, Durability Policy: Transient Local, Reliability Policy: Reliable, History Policy: Keep Last, Depth: 1}
+      Visual Enabled: true
+      Collision Enabled: false
+    - Class: rviz_default_plugins/Path
+      Name: Camera path
+      Enabled: true
+      Line Style: Billboards
+      Line Width: 0.004
+      Color: 0; 114; 178
+      Topic: {Value: /ibvs/camera_path, Depth: 5, Reliability Policy: Reliable, Durability Policy: Volatile, History Policy: Keep Last}
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Features and velocity
+      Enabled: true
+      Topic: {Value: /ibvs/markers, Depth: 5, Reliability Policy: Reliable, Durability Policy: Volatile, History Policy: Keep Last}
+    - Class: rviz_default_plugins/Image
+      Name: Matches
+      Enabled: true
+      Topic: {Value: /ibvs/overlay, Depth: 5, Reliability Policy: Reliable, Durability Policy: Volatile, History Policy: Keep Last}
+  Global Options:
+    Background Color: 250; 250; 250
+    Fixed Frame: world
+    Frame Rate: 30
+  Tools:
+    - {Class: rviz_default_plugins/MoveCamera}
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 0.95
+      Focal Point: {X: 0.17, Y: 0, Z: 0.10}
+      Name: Current View
+      Pitch: 0.42
+      Yaw: 5.55
+      Target Frame: world
+Window Geometry:
+  Width: 1280
+  Height: 900
+  Hide Left Dock: false
+  Hide Right Dock: true

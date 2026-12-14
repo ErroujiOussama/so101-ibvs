@@ -1,0 +1,11 @@
+# Objects swing about the base while the arm servoes, with and without feed-forward.
+# Depth from motion assumes a static target, so it is off here.
+seed: 15
+trials: 3
+duration: 20.0
+sampling: {alpha: 0.05, radial: 0.01, start_offset: [0.15, 0.1, 0.1, 0.1, 0.2]}
+conditions:
+  T16_fb: {motion: {amplitude: 0.25, period: 16}, ibvs_servo: {gain_inf: 1.6, estimate_depth: false, prior_depth: 0.25, target_feedforward: false}}
+  T16_ff: {motion: {amplitude: 0.25, period: 16}, ibvs_servo: {gain_inf: 1.6, estimate_depth: false, prior_depth: 0.25, target_feedforward: true}}
+  T8_fb: {motion: {amplitude: 0.25, period: 8}, ibvs_servo: {gain_inf: 1.6, estimate_depth: false, prior_depth: 0.25, target_feedforward: false}}
+  T8_ff: {motion: {amplitude: 0.25, period: 8}, ibvs_servo: {gain_inf: 1.6, estimate_depth: false, prior_depth: 0.25, target_feedforward: true}}

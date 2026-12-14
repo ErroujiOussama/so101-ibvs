@@ -1,0 +1,7 @@
+# Sideways shifts that a 5-DoF arm cannot follow exactly.
+seed: 16
+trials: 10
+duration: 10.0
+sampling: {alpha: 0.2, radial: 0.02, lateral: 0.05, start_offset: [0.2, 0.15, 0.15, 0.15, 0.3]}
+conditions:
+  ours:

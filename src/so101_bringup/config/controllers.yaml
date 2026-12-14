@@ -1,0 +1,14 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 100
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+    arm_position_controller:
+      type: forward_command_controller/ForwardCommandController
+
+# The SO-101 bus servos are position controlled, so the servo loop streams
+# integrated joint positions, in simulation exactly as it would on the arm.
+arm_position_controller:
+  ros__parameters:
+    joints: ["1", "2", "3", "4", "5"]
+    interface_name: position

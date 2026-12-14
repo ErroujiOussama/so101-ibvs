@@ -1,0 +1,7 @@
+# Install into a venv created with --system-site-packages so that rclpy is visible.
+# torch: pick the build for your CUDA version at https://pytorch.org
+torch>=2.2
+torchvision
+kornia
+numpy<2            # cv_bridge on Jazzy is built against NumPy 1.x
+lightglue @ git+https://github.com/cvg/LightGlue.git

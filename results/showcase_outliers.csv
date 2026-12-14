@@ -1,0 +1,5 @@
+suite,condition,trial,alpha_deg,shift_mm,start_mm,start_deg,final_mm,final_deg,final_px,settle_s,valid_ratio,rate_hz,matches
+showcase_outliers,robust,0,21.005,12.319,46.6,17.349,0.0221,0.0022,0.1103,4.472,1.0,15.375,433.5122
+showcase_outliers,robust,1,-12.757,22.066,21.9392,24.5547,0.0178,0.0034,0.0795,3.594,1.0,16.375,455.6031
+showcase_outliers,plain,0,21.005,12.319,46.6,17.349,22.3299,3.8951,131.0203,nan,1.0,15.25,410.7295
+showcase_outliers,plain,1,-12.757,22.066,21.9392,24.5547,30.9475,6.2638,130.6675,nan,1.0,15.125,399.9421

@@ -1,0 +1,17 @@
+so101-ibvs
+Copyright 2025-2026 Oussama Errouji
+
+This product includes the following third-party material, all under Apache-2.0:
+
+- SO-101 meshes and kinematic model: TheRobotStudio, SO-ARM100
+  https://github.com/TheRobotStudio/SO-ARM100
+- Xacro conversion of the SO-101 model: Pavankv92, lerobot_ws
+  https://github.com/Pavankv92/lerobot_ws
+  Modified here: mesh paths, base frame, colours, removed transmissions, new
+  wrist camera and ros2_control block.
+
+Not included, downloaded at run time from their authors:
+
+- LightGlue (Apache-2.0) and ALIKED (BSD-3-Clause)
+- SuperPoint and SuperGlue are supported but not distributed: their licence is
+  for noncommercial research only and does not permit redistribution.

@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <model name="target_scene">
+    <static>true</static>
+    <link name="link">
+      <visual name="map">
+        <pose>0 0 0.0015 0 0 0</pose>
+        <geometry><box><size>0.26 0.34 0.003</size></box></geometry>
+        <material><ambient>1 1 1 1</ambient><diffuse>1 1 1 1</diffuse><specular>0.05 0.05 0.05 1</specular><pbr><metal><albedo_map>materials/map.png</albedo_map><roughness>0.9</roughness><metalness>0.0</metalness></metal></pbr></material>
+      </visual>
+      <visual name="book_a">
+        <pose>0.045 0.075 0.018 0 0 0.25</pose>
+        <geometry><box><size>0.13 0.1 0.03</size></box></geometry>
+        <material><ambient>1 1 1 1</ambient><diffuse>1 1 1 1</diffuse><specular>0.05 0.05 0.05 1</specular><pbr><metal><albedo_map>materials/book_a.png</albedo_map><roughness>0.9</roughness><metalness>0.0</metalness></metal></pbr></material>
+      </visual>
+      <visual name="book_b">
+        <pose>-0.035 -0.085 0.0255 0 0 -0.35</pose>
+        <geometry><box><size>0.1 0.08 0.045</size></box></geometry>
+        <material><ambient>1 1 1 1</ambient><diffuse>1 1 1 1</diffuse><specular>0.05 0.05 0.05 1</specular><pbr><metal><albedo_map>materials/book_b.png</albedo_map><roughness>0.9</roughness><metalness>0.0</metalness></metal></pbr></material>
+      </visual>
+      <visual name="parcel">
+        <pose>0.07 -0.05 0.038 0 0 0.5</pose>
+        <geometry><box><size>0.07 0.09 0.07</size></box></geometry>
+        <material><ambient>1 1 1 1</ambient><diffuse>1 1 1 1</diffuse><specular>0.05 0.05 0.05 1</specular><pbr><metal><albedo_map>materials/parcel.png</albedo_map><roughness>0.9</roughness><metalness>0.0</metalness></metal></pbr></material>
+      </visual>
+    </link>
+  </model>
+</sdf>

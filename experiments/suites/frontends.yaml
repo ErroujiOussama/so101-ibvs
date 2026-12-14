@@ -1,0 +1,10 @@
+# Same controller, different feature front-ends.
+seed: 14
+trials: 10
+duration: 10.0
+sampling: {alpha: 0.4, radial: 0.035, start_offset: [0.30, 0.25, 0.25, 0.25, 0.50]}
+conditions:
+  aliked_lightglue:
+  superpoint_superglue: {ibvs_matcher: {frontend: superpoint_superglue}}   # needs SUPERGLUE_PATH
+  sift: {ibvs_matcher: {frontend: sift}}
+  orb: {ibvs_matcher: {frontend: orb}}
