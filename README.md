@@ -1,6 +1,5 @@
 # so101-ibvs
 
-[![CI](https://github.com/ErroujiOussama/so101-ibvs/actions/workflows/ci.yml/badge.svg)](https://github.com/ErroujiOussama/so101-ibvs/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 
 Image-based visual servoing (IBVS) for the SO-101 arm in ROS 2, with learned feature matching.
